@@ -51,9 +51,12 @@ Please make special note if a change requires existing code to be updated (e.g. 
 ## CMake Flags ##
 The following cmake flags are used to identify the OpenCL implementation on a system.
 * `OPENCL_INCLUDE_DIRS`
+  * Should be set to the include path in order for the compiler to find the `CL/cl.h` header.
   * Example for NVIDIA on Linux: `/usr/include/nvidia-current`
 * `OPENCL_LIBRARIES`
+  * Should be set to the `libOpenCL.so` file for the OpenCL implementation.
   * Example for NVIDIA on Linux: `/usr/lib/nvidia-current/libOpenCL.so`
+  * Example for AMD on Linux: `/usr/lib/fglrx/libOpenCL.so`
 
 The following cmake flags control building the Boost.Compute benchmarks, examples, and tests. Enable them to build those components.
 * `BOOST_COMPUTE_BUILD_BENCHMARKS`: enables the benchmarks in the `perf/` directory
