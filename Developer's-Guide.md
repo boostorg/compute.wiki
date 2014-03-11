@@ -47,6 +47,7 @@ Please make special note if a change requires existing code to be updated (e.g. 
 ## Submitting Patches ##
 * Patches can be submitted through the pull-request system on GitHub or through email.
 * Please try to rebase your changes on the current master branch before submitting.
+* Base your commits on the stable `master` branch but submit pull-requests against the `develop` branch (all commits are tested in `develop` before being merged to `master`).
 
 ## CMake Flags ##
 The following cmake flags are used to identify the OpenCL implementation on a system.
