@@ -75,3 +75,9 @@ There are a few environment variables which, when set, affect how Boost.Compute 
 * `BOOST_COMPUTE_DEFAULT_DEVICE`: name of a compute device (e.g. "GTX TITAN")
 * `BOOST_COMPUTE_DEFAULT_PLATFORM`: name of a platform (e.g. "NVIDIA CUDA")
 * `BOOST_COMPUTE_DEFAULT_VENDOR`: name of a device vendor (e.g. "NVIDIA")
+
+## Open Projects ##
+
+See the issues labeled [`task`](https://github.com/kylelutz/compute/labels/task) for a list of good projects to get started on.
+
+Also, more tests are always helpful and a good way to get familiar with the code and development work-flow.
