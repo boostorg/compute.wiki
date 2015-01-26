@@ -49,6 +49,8 @@ Please make special note if a change requires existing code to be updated (e.g. 
 * Please try to rebase your changes on the current master branch before submitting.
 * Base your commits on the stable `master` branch but submit pull-requests against the `develop` branch (all commits are tested in `develop` before being merged to `master`).
 
+Also read through the ["How to write the perfect pull request"](https://github.com/blog/1943-how-to-write-the-perfect-pull-request) guide for some general advice on submitting pull-requests through GitHub.
+
 ## CMake Flags ##
 The following cmake flags are used to identify the OpenCL implementation on a system.
 * `OPENCL_INCLUDE_DIRS`
