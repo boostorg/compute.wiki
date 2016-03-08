@@ -3,7 +3,7 @@ Before beginning development ensure you can build the library and run the test-s
 
 ```
 # clone the repository
-git clone https://github.com/kylelutz/compute.git
+git clone https://github.com/boostorg/compute.git
 
 # go to the compute directory
 cd compute
@@ -25,7 +25,7 @@ make
 ctest
 ```
 
-Also be sure to read through the [getting started](http://kylelutz.github.io/compute/boost_compute/gettingstarted.html) guide and the [tutorial](http://kylelutz.github.io/compute/boost_compute/tutorial.html).
+Also be sure to read through the [getting started](http://boostorg.github.io/compute/boost_compute/getting_started.html) guide and the [tutorial](http://boostorg.github.io/compute/boost_compute/tutorial.html).
 
 Please send me an email (kyle.r.lutz@gmail.com) if you encounter any issues or have any questions.
 
@@ -69,7 +69,7 @@ The following cmake flags control building the Boost.Compute benchmarks, example
 ## Building and Running Tests ##
 To build the tests you must enable the `BOOST_COMPUTE_BUILD_TESTS` option in cmake. The tests can be run by executing the `ctest` command from the build directory. 
 
-Please report any tests failures to the [issue tracker](https://github.com/kylelutz/compute/issues) along with the test's output and information on your system and compute device.
+Please report any tests failures to the [issue tracker](https://github.com/boostorg/compute/issues) along with the test's output and information on your system and compute device.
 
 ## Environment Variables ##
 There are a few environment variables which, when set, affect how Boost.Compute interacts with the system. The following variables will influence the default compute device returned from `system::default_device()`.
@@ -80,6 +80,6 @@ There are a few environment variables which, when set, affect how Boost.Compute 
 
 ## Open Projects ##
 
-See the issues labeled [`task`](https://github.com/kylelutz/compute/labels/task) for a list of good projects to get started on.
+See the issues labeled [`task`](https://github.com/boostorg/compute/labels/task) for a list of good projects to get started on.
 
 Also, more tests are always helpful and a good way to get familiar with the code and development work-flow.
